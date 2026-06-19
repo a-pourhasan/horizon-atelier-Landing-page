@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sWall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#efe6d8"/>
+      <stop offset=".62" stop-color="#cdbda7"/>
+      <stop offset="1" stop-color="#7f6b57"/>
+    </linearGradient>
+    <linearGradient id="sFloor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9c7b1"/>
+      <stop offset="1" stop-color="#745742"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".55" cy=".4" r=".5">
+      <stop offset="0" stop-color="#ffe8b0" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffe8b0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#151513"/>
+  <path d="M0 0h1200v530L650 450 0 548Z" fill="url(#sWall)"/>
+  <path d="M0 548 650 450l550 80v370H0Z" fill="url(#sFloor)"/>
+  <rect x="770" y="92" width="270" height="374" fill="#f6f2ea"/>
+  <rect x="807" y="130" width="196" height="300" fill="#9d856a"/>
+  <circle cx="905" cy="276" r="230" fill="url(#glow)"/>
+  <path d="M138 246c116-34 226-32 330 10v278H138Z" fill="#e6dbc9"/>
+  <path d="M188 286c76-22 154-22 234 0v208H188Z" fill="#a8947c"/>
+  <path d="M370 606c130-88 310-92 452-10 50 29 70 78 48 112H316c-24-38-7-76 54-102Z" fill="#b76d4a"/>
+  <path d="M280 690h664v72H280Z" fill="#efe8dc"/>
+  <ellipse cx="626" cy="582" rx="220" ry="48" fill="#151513" opacity=".16"/>
+  <ellipse cx="642" cy="735" rx="202" ry="42" fill="#151513" opacity=".18"/>
+  <path d="M476 366c52-94 176-108 244-20 50 66 36 162-32 208H438c-28-54-16-126 38-188Z" fill="#58624a"/>
+  <path d="M502 412c38-56 114-64 164-12 36 38 38 98 6 140H474c-12-40-2-84 28-128Z" fill="#d8d2c8"/>
+  <path d="M230 787h770" stroke="#151513" stroke-opacity=".22" stroke-width="5"/>
+  <g fill="none" stroke="#151513" stroke-opacity=".14" stroke-width="4">
+    <path d="M0 548 370 606M1200 530 822 596M0 642l280 48M1200 630 944 690"/>
+  </g>
+</svg>
